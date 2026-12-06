@@ -240,6 +240,6 @@
   "name": "caledapt-agent-trust",
   "release_type": "open-source-linux-release-candidate",
   "signed": false,
-  "source_commit": "2808f28cfcc2cd12b5bdfdd8bd6b1e683d8e92e4",
+  "source_commit": "1addbc456a64230cc8c84e09e083739b9591d241",
   "version": "0.11.0rc2"
 }
